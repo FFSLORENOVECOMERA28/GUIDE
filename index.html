@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Galerie Verticale Centrée</title>
+    <style>
+        body {
+            margin: 0;
+            background: #f0f0f0;
+        }
+
+        /* Le conteneur est centré grâce à margin: auto */
+        .gallery {
+            max-width: 575px;       /* largeur max de la colonne */
+            width: 90%;             /* largeur adaptable */
+            margin: 0 auto;         /* CENTRAGE RÉEL */
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;     /* centre le contenu interne */
+        }
+
+        .gallery img {
+            width: 100%;            /* image jamais plus large que le conteneur */
+            height: auto;           /* pas de déformation */
+            margin-bottom: 20px;
+            border-radius: 12px;
+            object-fit: contain;
+            display: block;         /* important pour centrer une image */
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <img src="1 corriger.jpg" alt="">
+        <img src="2 corriger.jpg" alt="">
+        <img src="3 corriger.jpg" alt="">
+        <img src="4 corriger.jpg" alt="">
+	<img src="5 corriger.jpg" alt="">
+	<img src="6 corriger.jpg" alt="">
+	<img src="7 corriger.jpg" alt="">
+    </div>
+</body>
+</html>
